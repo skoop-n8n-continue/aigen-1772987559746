@@ -1,8 +1,8 @@
 :root {
-    --primary: #00b7af;
-    --dark: #10181f;
-    --light: #ffffff;
-    --secondary: #6a7071;
+    --primary: #22c55e;
+    --dark: #052e16;
+    --light: #f0fdf4;
+    --secondary: #86efac;
     --font-family: 'JetBrains Mono', monospace;
 }
 
@@ -40,7 +40,7 @@ body {
     letter-spacing: -0.05em;
     margin-bottom: 0.2em;
     color: var(--primary);
-    text-shadow: 0 0 30px rgba(0, 183, 175, 0.3);
+    text-shadow: 0 0 30px rgba(34, 197, 94, 0.3);
 }
 
 .date {
@@ -72,7 +72,7 @@ body {
 }
 
 .badge.online {
-    background: rgba(0, 183, 175, 0.2);
+    background: rgba(34, 197, 94, 0.2);
     color: var(--primary);
 }
 
