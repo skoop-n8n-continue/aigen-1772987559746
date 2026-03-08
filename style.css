@@ -1,0 +1,90 @@
+:root {
+    --primary: #00b7af;
+    --dark: #10181f;
+    --light: #ffffff;
+    --secondary: #6a7071;
+    --font-family: 'JetBrains Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark);
+    color: var(--light);
+    font-family: var(--font-family);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    cursor: none; /* Good for digital signage */
+}
+
+.container {
+    text-align: center;
+    padding: 2rem;
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.clock {
+    font-size: 20vw; /* Responsive large font */
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    margin-bottom: 0.2em;
+    color: var(--primary);
+    text-shadow: 0 0 30px rgba(0, 183, 175, 0.3);
+}
+
+.date {
+    font-size: 5vw;
+    font-weight: 400;
+    color: var(--light);
+    opacity: 0.9;
+    margin-bottom: 0.5em;
+}
+
+.timezone {
+    font-size: 2vw;
+    color: var(--secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 2rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 700;
+    background: rgba(106, 112, 113, 0.2);
+    color: var(--secondary);
+    transition: all 0.3s ease;
+}
+
+.badge.online {
+    background: rgba(0, 183, 175, 0.2);
+    color: var(--primary);
+}
+
+/* Adjust sizes for very wide or narrow screens */
+@media (min-width: 1600px) {
+    .clock { font-size: 320px; }
+    .date { font-size: 80px; }
+    .timezone { font-size: 32px; }
+}
+
+@media (max-width: 600px) {
+    .clock { font-size: 25vw; }
+    .date { font-size: 8vw; }
+    .timezone { font-size: 4vw; }
+}
